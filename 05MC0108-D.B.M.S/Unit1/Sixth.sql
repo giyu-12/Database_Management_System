@@ -1,0 +1,14 @@
+--Write a PL/SQL block that find Area Of Rectangle
+
+SET SERVEROUTPUT ON
+DECLARE
+L NUMBER(6,2);
+W NUMBER(6,2);
+AREA NUMBER(10,2);
+BEGIN
+L:=12;
+W:=10;
+AREA:=L*W;
+DBMS_OUTPUT.PUT_LINE(AREA);
+END;
+/
